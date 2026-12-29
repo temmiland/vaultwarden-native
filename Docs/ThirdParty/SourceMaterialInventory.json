@@ -1,0 +1,284 @@
+{
+  "excludedFromPublication": [
+    "Configuration/Local.xcconfig",
+    ".git",
+    ".build",
+    "Packages/VaultwardenSDK/Frameworks"
+  ],
+  "files": [
+    {
+      "bytes": 5353,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Artwork/vaultwarden-icon.svg",
+      "sha256": "c58fe91554bda6e1be51bd0cf56ac84ab63f798d5173e41e71e1aa1de515c7ef"
+    },
+    {
+      "bytes": 85926,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "sha256": "fc7199486746072c103ce889291de268f5f89a5348d961aff5cd073181d62e56"
+    },
+    {
+      "bytes": 8161,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-128.png",
+      "sha256": "ee56b3118cfa208c813827e24d7388c94c31684cbb69f3fd933335aabe8bbee1"
+    },
+    {
+      "bytes": 18248,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-128@2x.png",
+      "sha256": "18bc26663cbe28f52767e14fac15a8dc7a2c123e10846334d4c8683a3dcf245f"
+    },
+    {
+      "bytes": 793,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-16.png",
+      "sha256": "639032ce9687fa2a54c4a8b83aadb1fb2b109676d30d1c9608aca5b8302906d2"
+    },
+    {
+      "bytes": 1695,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-16@2x.png",
+      "sha256": "502e8f50ee799791addf1614d23099139d0afee75fd909c49330624533106321"
+    },
+    {
+      "bytes": 18248,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-256.png",
+      "sha256": "18bc26663cbe28f52767e14fac15a8dc7a2c123e10846334d4c8683a3dcf245f"
+    },
+    {
+      "bytes": 42051,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-256@2x.png",
+      "sha256": "f26e6f6ea00aae295e2d80251c6d229473d9f3918508a86619236b8672fc6cc0"
+    },
+    {
+      "bytes": 1695,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-32.png",
+      "sha256": "502e8f50ee799791addf1614d23099139d0afee75fd909c49330624533106321"
+    },
+    {
+      "bytes": 4224,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-32@2x.png",
+      "sha256": "f5eff1ab82343cd5c112c8781a65a423e85a9d07616978c62acd7d334b2472a6"
+    },
+    {
+      "bytes": 42051,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-512.png",
+      "sha256": "f26e6f6ea00aae295e2d80251c6d229473d9f3918508a86619236b8672fc6cc0"
+    },
+    {
+      "bytes": 101012,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "App/Resources/Assets.xcassets/AppIcon.appiconset/icon-512@2x.png",
+      "sha256": "2a155adff6bc622b29772074c88a0a5eae44492dad6a90a25da24fddf37f92e8"
+    },
+    {
+      "bytes": 995,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Docs/ThirdParty/Bitwarden-LICENSE.txt",
+      "sha256": "38e9e1a0452419fb8d2d8d023a79ff31f3106850f90d5ff381d45e65a0f992d9"
+    },
+    {
+      "bytes": 35140,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Docs/ThirdParty/Bitwarden-LICENSE_GPL.txt",
+      "sha256": "b98fbb37db5b23bc5cfdcd16793206a5a7120a7b01f75374e5e0888376e4691c"
+    },
+    {
+      "bytes": 15856,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Docs/ThirdParty/Bitwarden-LICENSE_SDK.txt",
+      "sha256": "db90f749155d7f8f354cff46a7395e5f4ae1012ba6a455aa2d3213ca9b00447d"
+    },
+    {
+      "bytes": 34523,
+      "material": "Vaultwarden icon / rendered app icons / preserved upstream license",
+      "path": "Docs/ThirdParty/Vaultwarden-LICENSE.txt",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "bytes": 334697,
+      "material": "Mozilla Public Suffix List",
+      "path": "Packages/AppModules/Sources/AutoFillData/Resources/public_suffix_list.dat",
+      "sha256": "7333192f818588d9d0044d27d67210c782acd6d87cf71f54a00dfa20a561cfc9"
+    },
+    {
+      "bytes": 50136,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenApiBase.swift",
+      "sha256": "e80efd7b83dec0b1e8b0ffe155c5bc112dc6096bf59ee85e196b4049e00b8043"
+    },
+    {
+      "bytes": 132190,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenAuth.swift",
+      "sha256": "f6c82cd59ed583164f3b5f60c7e7ecbabecc32b712cac22b12eed60c686b2f19"
+    },
+    {
+      "bytes": 43441,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenCollections.swift",
+      "sha256": "359a51a7444fd63bbc3bf6b48c1c9418dfa94fc9459e3c34ed67642604900167"
+    },
+    {
+      "bytes": 309278,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenCore.swift",
+      "sha256": "ad067a92e7fc694431333a601bcbfab8e7a7e0e51f5fbc2ccaf296e31a7ce4b2"
+    },
+    {
+      "bytes": 54753,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenCrypto.swift",
+      "sha256": "60c442c67dd0b5df79a6ac810380b52f9c7bade16fcb7e8ad9053d964af1c0e1"
+    },
+    {
+      "bytes": 40392,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenCryptoSyncHandler.swift",
+      "sha256": "7e67e76602e96ee2d1069fff76df4018aa0e65254d6d7b9a34c5708c66c2e368"
+    },
+    {
+      "bytes": 22560,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenEncoding.swift",
+      "sha256": "ac9817bfdbddac2d52159955c5fafe5b63f8bd9fe2d659ad24869aa4e7fb44ec"
+    },
+    {
+      "bytes": 27868,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenExporters.swift",
+      "sha256": "daa72a29cdeb96f408ffd6469ed843b0cab57554c60f423008cda4df095e2d74"
+    },
+    {
+      "bytes": 149459,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenFido.swift",
+      "sha256": "20b9a81e9b5f94f771942f79ff7f5d4775e9377368d0c87fba0d48f5ebaa7c5f"
+    },
+    {
+      "bytes": 53625,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenGenerators.swift",
+      "sha256": "6633deac83ba69543dcf2f3fe528bf6b0e61f57af7851f64e70724bbef1bd1b6"
+    },
+    {
+      "bytes": 71539,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenImporters.swift",
+      "sha256": "77941eadd0bf6558ea575752117f5cff53598ae52934213f83d3b0076572c11c"
+    },
+    {
+      "bytes": 27579,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenManagedSettings.swift",
+      "sha256": "efdbb7abbff882d393d0f4f0a431d468f71718716917d867ce920e587e8143aa"
+    },
+    {
+      "bytes": 93249,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenOrganizations.swift",
+      "sha256": "3eef43048bb6c392409ba30d4da7df8ef368e04665e86a01f2e64324cc1e53b3"
+    },
+    {
+      "bytes": 20392,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenPM.swift",
+      "sha256": "a0efda3014c93e4d0e7f2cea4e9ad6e5901e28e641e63d7cf5b164c091617df0"
+    },
+    {
+      "bytes": 86428,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenPolicies.swift",
+      "sha256": "14894ed17c54209edbbea36e6a19d4f02f8fcef8e7646687403d9dff5d2cd0c2"
+    },
+    {
+      "bytes": 31241,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenRandom.swift",
+      "sha256": "b531de6a302f8798a28690fbba509b9a6248cf7aefd678c1a7c23581a5b6bc2a"
+    },
+    {
+      "bytes": 666255,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenSDK.swift",
+      "sha256": "d1c8c79a2da21dacd34cb2ab2c777431a837d2928f08c000c61e1e3faf63f43b"
+    },
+    {
+      "bytes": 131247,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenSend.swift",
+      "sha256": "d4102a39d4254e46bb0e7ecf82ba8aced45a9008233fc74ff88127d940dad0f0"
+    },
+    {
+      "bytes": 63157,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenServerCommunicationConfig.swift",
+      "sha256": "ade1bee51ced0ed427bbfcbb4f0406154acb470633093f2b70ac99684bbb77f2"
+    },
+    {
+      "bytes": 28906,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenSsh.swift",
+      "sha256": "15097d4ee435c07d73ef9b7ee279a591eeb025f3796404b2235123fec2af1e7c"
+    },
+    {
+      "bytes": 25770,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenState.swift",
+      "sha256": "c0e23f6ba6380393d3b0985889d4f95cd6dd00fb04b8152a55c19ad036a14085"
+    },
+    {
+      "bytes": 33698,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenUnlock.swift",
+      "sha256": "0d4c23f163b340e9d9416b4d412e6e2dc2af34bf6e8f99aea85d9e56a362b7f3"
+    },
+    {
+      "bytes": 77203,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenUserCryptoManagement.swift",
+      "sha256": "de26df973a950f692c0bc1e16eca803d3eef95891d575d8b038b72f6e7e33063"
+    },
+    {
+      "bytes": 23733,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenUuid.swift",
+      "sha256": "20e44ec29eb9547f39950205c910a727d0d41b4418c292daa1fc49c8d0883f54"
+    },
+    {
+      "bytes": 356689,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdk/BitwardenVault.swift",
+      "sha256": "0fec2e0bf6d1e1cc637daa8a26ea4e80b879e85afea17fdfe859deff94b1ac64"
+    },
+    {
+      "bytes": 911,
+      "material": "Bitwarden SDK / support / preserved license texts",
+      "path": "Packages/VaultwardenSDK/Sources/BitwardenSdkSupport/NaiveDateFormatter.swift",
+      "sha256": "157610fe70ca53028be7cebd4f74292e4c64d28caf67b12ebf17d11013bed9ae"
+    },
+    {
+      "bytes": 1735,
+      "material": "SDK build patch",
+      "path": "Scripts/patches/0001-add-macos-target-to-xcframework-build.patch",
+      "sha256": "7e3777449395546c661ca9fabb173b56f1d1214edfa57b93902841ac3fe5cc94"
+    },
+    {
+      "bytes": 3829,
+      "material": "Experimental SDK dependency lockfile patch (not applied by default)",
+      "path": "Scripts/patches/0002-sdk-dependency-mitigation-experimental.patch",
+      "sha256": "2025ab24ccf654e48a69654ad37e31b09de8a7dcb8104d052e109ae48d23f230"
+    }
+  ],
+  "schemaVersion": 1,
+  "scope": "Actual third-party source, support, dataset, notices and SDK build patch in source publication. Inventory is not a license election or distribution approval.",
+  "sdkRevision": "1de9a6a8fa3a2839601cf5b0789cde2611406f2b",
+  "vaultwardenIconRevision": "17b159beff4b892f07f61f38ce2fe452e55251c1"
+}

@@ -1,0 +1,40 @@
+diff --git a/crates/bitwarden-uniffi/swift/build.sh b/crates/bitwarden-uniffi/swift/build.sh
+index b563d202e..3c947b9e1 100755
+--- a/crates/bitwarden-uniffi/swift/build.sh
++++ b/crates/bitwarden-uniffi/swift/build.sh
+@@ -88,8 +88,14 @@ if [ -n "$BUILD_DEVICE" ]; then
+   TARGETS+=(--target aarch64-apple-ios)
+ fi
+ 
++if [[ "${BUILD_MACOS:-false}" = "true" ]]; then
++  export MACOSX_DEPLOYMENT_TARGET="14.0"
++  TARGETS+=(--target aarch64-apple-darwin --target x86_64-apple-darwin)
++fi
++
+ # One invocation for all targets, so Cargo can build them in parallel.
+-cargo build --package bitwarden-uniffi \
++# Preserve upstream's application-extension and non-commercial dependency guards on every target.
++cargo build --locked --package bitwarden-uniffi \
+   "${TARGETS[@]}" \
+   $PROFILE_FLAG
+ 
+@@ -113,8 +119,18 @@ if [ -n "$BUILD_SIM" ]; then
+   BINDGEN_DYLIB=../../../target/aarch64-apple-ios-sim/$PROFILE/libbitwarden_uniffi.dylib
+ fi
+ 
++if [[ "${BUILD_MACOS:-false}" = "true" ]]; then
++  mkdir -p "tmp/target/universal-macos/$PROFILE"
++  lipo -create "../../../target/aarch64-apple-darwin/$PROFILE/libbitwarden_uniffi.a" \
++    "../../../target/x86_64-apple-darwin/$PROFILE/libbitwarden_uniffi.a" \
++    -output "./tmp/target/universal-macos/$PROFILE/libbitwarden_uniffi.a"
++  XCFRAMEWORK_LIBS+=(-library "./tmp/target/universal-macos/$PROFILE/libbitwarden_uniffi.a" -headers ./tmp/Headers)
++fi
++
+ # Generate swift bindings
+-cargo run -p uniffi-bindgen generate \
++# Askama template paths must use the physical Cargo registry path when CARGO_HOME is a symlink.
++export CARGO_HOME="$(cd "${CARGO_HOME:-$HOME/.cargo}" && pwd -P)"
++cargo run --locked -p uniffi-bindgen generate \
+   $BINDGEN_DYLIB \
+   --language swift \
+   --no-format \

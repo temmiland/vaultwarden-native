@@ -1,0 +1,86 @@
+{
+  "advisories": [],
+  "cargoLockSHA256": "250f082117aebde84d3d3493578579674c44e1d25a9bf81711a96c97e0edf18c",
+  "database": {
+    "advisory-count": 1695,
+    "last-commit": "9cf119a0fb78a6366f6b65fe71e6a8bdee3d52e8",
+    "last-updated": "2026-12-28T11:43:30+01:00"
+  },
+  "remainingFindingsDecision": "No vulnerability entries remain in the audited lockfile. The unmaintained warnings are upstream dependencies and stay disclosed; a clean audit is not a security review.",
+  "resolvedAdvisories": [
+    {
+      "id": "RUSTSEC-2026-0387",
+      "package": "crypto-bigint",
+      "patchedVersionRequirements": [
+        ">=0.7.6"
+      ],
+      "previousVersion": "0.5.5",
+      "version": "0.7.12"
+    },
+    {
+      "id": "RUSTSEC-2023-0071",
+      "package": "rsa",
+      "patchedVersionRequirements": [
+        ">=0.10.0"
+      ],
+      "previousVersion": "0.10.0-rc.19",
+      "version": "0.10.0"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "schemaVersion": 1,
+  "sdkRevision": "1de9a6a8fa3a2839601cf5b0789cde2611406f2b",
+  "upstreamComparison": {
+    "auditDatabaseCommit": "9cf119a0fb78a6366f6b65fe71e6a8bdee3d52e8",
+    "auditDatabaseUpdated": "2026-12-28T11:43:30+01:00",
+    "cargoLockSHA256": "250f082117aebde84d3d3493578579674c44e1d25a9bf81711a96c97e0edf18c",
+    "decision": "Pin upgraded to this revision with its unmodified upstream Cargo.lock; no dependency patch is applied.",
+    "remainingAdvisoryIDs": [],
+    "revision": "1de9a6a8fa3a2839601cf5b0789cde2611406f2b",
+    "vulnerabilityCount": 0
+  },
+  "warnings": {
+    "unmaintained": [
+      {
+        "id": "RUSTSEC-2026-0374",
+        "name": "basic-toml",
+        "version": "0.1.10"
+      },
+      {
+        "id": "RUSTSEC-2025-0141",
+        "name": "bincode",
+        "version": "1.3.3"
+      },
+      {
+        "id": "RUSTSEC-2023-0028",
+        "name": "buf_redux",
+        "version": "0.8.4"
+      },
+      {
+        "id": "RUSTSEC-2026-0543",
+        "name": "chrono",
+        "version": "0.4.45"
+      },
+      {
+        "id": "RUSTSEC-2023-0050",
+        "name": "multipart",
+        "version": "0.18.0"
+      },
+      {
+        "id": "RUSTSEC-2023-0081",
+        "name": "safemem",
+        "version": "0.3.3"
+      },
+      {
+        "id": "RUSTSEC-2021-0146",
+        "name": "twoway",
+        "version": "0.1.8"
+      },
+      {
+        "id": "RUSTSEC-2024-0449",
+        "name": "unsafe-libyaml",
+        "version": "0.2.11"
+      }
+    ]
+  }
+}
